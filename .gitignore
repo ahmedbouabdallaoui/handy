@@ -11,7 +11,6 @@ __pycache__/
 venv/
 *.pyc
 docs/
-claude.md
 .DS_Store
 *.db
 *.sqlite
